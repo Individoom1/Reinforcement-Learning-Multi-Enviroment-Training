@@ -8,14 +8,14 @@ Multi-Environment RL Agent Training with Stable-Baselines3 and Gymnasium
 
 ## 📋 Features
 
-- ✅ **Multiple Environments**: CartPole, MountainCar, Pendulum, Acrobot, and MountainCarContinuous
-- ✅ **Three RL Algorithms**: PPO (Proximal Policy Optimization), A2C (Actor-Critic), SAC (Soft Actor-Critic)
-- ✅ **Custom Training Callbacks**: Real-time logging of rewards, episode lengths, and metrics
-- ✅ **Comprehensive Visualization**: 6-panel training plots with moving averages, distributions, and trend analysis
-- ✅ **Algorithm Comparison**: Compare performance of different algorithms on the same environment
-- ✅ **Model Evaluation**: Test trained models with visualization and detailed statistics
-- ✅ **TensorBoard Integration**: Monitor training in real-time with TensorBoard
-- ✅ **Interactive CLI Menu**: User-friendly interface for easy access to all features
+- **Multiple Environments**: CartPole, MountainCar, Pendulum, Acrobot, and MountainCarContinuous
+- **Three RL Algorithms**: PPO (Proximal Policy Optimization), A2C (Actor-Critic), SAC (Soft Actor-Critic)
+- **Custom Training Callbacks**: Real-time logging of rewards, episode lengths, and metrics
+- **Comprehensive Visualization**: 6-panel training plots with moving averages, distributions, and trend analysis
+- **Algorithm Comparison**: Compare performance of different algorithms on the same environment
+- **Model Evaluation**: Test trained models with visualization and detailed statistics
+- **TensorBoard Integration**: Monitor training in real-time with TensorBoard
+- **Interactive CLI Menu**: User-friendly interface for easy access to all features
 
 ---
 
@@ -423,22 +423,6 @@ Contributions are welcome! Feel free to:
 - Add support for more environments
 - Improve documentation
 - Optimize training performance
-
----
-
-## 👨‍💻 Author
-
-**Created for Deep Reinforcement Learning Education**
-
----
-
-## 📞 Support
-
-For questions or issues:
-1. Check the **Troubleshooting** section above
-2. Review the code comments
-3. Consult Stable-Baselines3 documentation
-4. Open an issue on GitHub
 
 ---
 
